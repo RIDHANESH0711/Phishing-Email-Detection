@@ -1,0 +1,8 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.streamlit/
+phishing_model.joblib
+model_metrics.txt
+.DS_Store

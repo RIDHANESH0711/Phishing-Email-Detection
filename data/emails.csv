@@ -1,0 +1,103 @@
+text,label
+Urgent: Verify your bank account now. Your account will be suspended today. Verify your details immediately at http://secure-bank-login.example/verify,phishing
+You won a prize. Congratulations! You have won a gift card. Claim your reward now by clicking this link http://claim-prize.example,phishing
+Payment failed - action required. Your recent payment failed. Update your billing information immediately to avoid service interruption.,phishing
+Password reset required. We detected unusual activity. Confirm your password at http://account-security.example/reset,phishing
+Delivery problem. Your parcel is on hold. Pay the small redelivery fee using this link http://delivery-fee.example/pay,phishing
+Final warning: mailbox full. Your mailbox will be disabled. Sign in here to increase storage http://mailbox-upgrade.example,phishing
+Invoice overdue. Please open the attached payment portal and submit your card details to avoid legal action.,phishing
+Tax refund available. You are eligible for a refund. Enter your personal information to receive it today.,phishing
+Security alert from support. We noticed suspicious login activity. Reply with your password so our team can secure your account.,phishing
+Limited time offer. Act now!!! Click http://bonus-cash.example to receive your exclusive cash reward.,phishing
+Confirm your identity. Your identity could not be verified. Upload your ID and bank details at http://verify-user.example,phishing
+Your subscription is expiring. Renew immediately using this payment link or your account will be permanently deleted.,phishing
+HR document needs review. Open the document at http://hr-docs.example and log in with your company credentials.,phishing
+"Unusual sign-in attempt. A login from a new device was detected. If this was not you, secure your account at http://signin-check.example",phishing
+You have a voice message. Listen to your message by signing in at http://voicemail-access.example,phishing
+Refund pending. Your refund is waiting. Confirm your card number and security code to release the funds.,phishing
+Action required: shared file. A file was shared with you. View it at http://onedrive-login-check.example,phishing
+Your account is locked. Unlock your account now by entering your username and password at http://unlock-account.example,phishing
+Payroll update. Your salary details need confirmation. Submit your bank account information today.,phishing
+Congratulations selected user. You have been selected for a cash award. Pay a processing fee to claim it.,phishing
+Update your email settings. Your email access expires in 24 hours. Verify your login at http://email-renewal.example,phishing
+Unpaid toll notice. Pay your outstanding toll immediately at http://toll-payment-alert.example or face a penalty.,phishing
+Document signature requested. Review and sign the document using http://e-sign-auth.example/login,phishing
+Your package is waiting. A delivery attempt failed. Enter your address and card details to reschedule.,phishing
+Important: account verification. Click here http://192.0.2.10/login and enter your credentials to prevent account closure.,phishing
+Get rich quickly. Earn guaranteed money from home. Send your details now to receive the opportunity.,phishing
+IT helpdesk password check. We need your current password to complete a security check. Reply as soon as possible.,phishing
+Your cloud storage is full. Your files will be removed unless you upgrade at http://storage-alert.example,phishing
+Bank transfer pending. Approve the transfer by entering your one-time code at http://bank-approval.example,phishing
+Exclusive deal ends today. Click now!!! Claim your free phone at http://free-device.example,phishing
+Account suspension notice. Your account has been flagged. Confirm your credentials immediately to restore access.,phishing
+"Verify recent transaction. If you did not make this purchase, visit http://transaction-review.example and sign in.",phishing
+New secure message. You have a secure message. Open http://secure-message-view.example to read it.,phishing
+Benefits enrollment closes. Submit your employee ID and password at http://benefits-enroll.example before midnight.,phishing
+Unclaimed funds notice. Funds are waiting in your name. Pay a release charge to transfer them.,phishing
+Your password expires. Keep access by validating your password at http://password-validation.example,phishing
+Action needed for your invoice. Download the invoice and enable macros to view the payment details.,phishing
+Confirm your card. Your card has been temporarily blocked. Re-enter card information at http://card-check.example,phishing
+Shared photo album. View your photos at http://photo-share-auth.example and sign in to continue.,phishing
+You have been overcharged. Request a refund by providing your banking details through this form today.,phishing
+Critical security update. Install this update from http://security-patch-download.example immediately.,phishing
+Your account requires attention. Failure to respond will result in closure. Click http://account-attention.example now.,phishing
+New message from administrator. Your account is under review. Send your login details to the administrator.,phishing
+Claim your bonus. A bonus is reserved for you. Pay a small fee and claim it now.,phishing
+Verify student scholarship. Your scholarship is approved. Submit your bank information at http://student-award.example,phishing
+Cloud document notification. Sign in to view the shared document at http://cloud-doc-access.example,phishing
+Unrecognized device. We blocked a sign-in. Confirm your details at http://device-check.example,phishing
+Payment confirmation needed. Your payment is incomplete. Enter your card number and CVV to finish.,phishing
+Your domain will expire. Renew your domain immediately at http://domain-renewal-alert.example,phishing
+Final notice. This is your final warning!!! Verify your account now or lose access.,phishing
+New voicemail notification. Your voice message is ready. Log in at http://voice-message-login.example,phishing
+"Meeting agenda for Monday. Hello team, attached is the agenda for Monday's project meeting. Please add your topics before Friday.",safe
+"Monthly newsletter. Here is our monthly newsletter with company updates, upcoming events, and team announcements.",safe
+Project status update. The development team completed the testing phase. We will review the results during tomorrow's meeting.,safe
+Lunch plans. Would you like to join us for lunch near the office today? Let me know what time works.,safe
+Receipt for your purchase. Thank you for your purchase. Your receipt is attached for your records. No action is required.,safe
+"Password changed successfully. This is a confirmation that your password was changed. If you made this change, no further action is needed.",safe
+Course registration confirmation. Your registration for the data science workshop is confirmed. The schedule is available on the university portal.,safe
+Weekly report. Please find the weekly progress report attached. Let me know if you have questions about the milestones.,safe
+Team celebration. We are organizing a small celebration for the project launch on Thursday afternoon.,safe
+Library due date reminder. This is a reminder that the books borrowed from the library are due next week.,safe
+Appointment reminder. This is a reminder of your appointment tomorrow at 10 AM. Contact the clinic if you need to reschedule.,safe
+Order shipped. Your order has shipped. You can view delivery progress in the order section of our official website.,safe
+Software maintenance notice. Scheduled maintenance will take place on Sunday. Some services may be unavailable during this period.,safe
+Thank you for attending. Thank you for attending today's webinar. We will share the presentation slides with participants.,safe
+Interview schedule. Your interview is scheduled for Tuesday at 2 PM. Please reply to confirm your availability.,safe
+Updated policy document. The revised employee handbook is available on the internal company portal for your review.,safe
+Travel itinerary. Your flight itinerary is attached. Please check the departure details before your trip.,safe
+Invoice from supplier. Please find the invoice for the services delivered last month. The payment terms are listed on the document.,safe
+Class timetable. The updated class timetable is available on the college website. Please check the notice board for changes.,safe
+Survey invitation. We are collecting feedback about the recent event. Participation is optional and responses are anonymous.,safe
+Security awareness training. The IT department has scheduled a security awareness session for all employees next week.,safe
+Document review. Could you review the attached draft and share your comments by Wednesday?,safe
+Community event. The neighborhood cleanup will take place this Saturday morning. Volunteers are welcome.,safe
+Delivery completed. Your package was delivered successfully. Thank you for shopping with us.,safe
+Bank statement ready. Your monthly statement is available in your bank's official mobile application.,safe
+Work from home update. The team will work remotely on Friday. The regular meeting will continue online.,safe
+Exam results published. Semester results have been published on the university examination portal.,safe
+New feature release. We have released a new feature. Read the release notes on our official product website.,safe
+Payment received. We have received your payment. A transaction receipt is available in your account dashboard.,safe
+Holiday schedule. The office will remain closed on the public holiday. Normal operations resume the following day.,safe
+Training materials. The training slides and practice exercises are attached for everyone registered in the course.,safe
+Team meeting minutes. Please review the minutes from today's meeting and send any corrections by tomorrow.,safe
+Your appointment is confirmed. Your appointment has been confirmed. We look forward to seeing you at the scheduled time.,safe
+Shipping update. The estimated delivery date for your order is Friday. You can contact customer support through the official site.,safe
+Welcome to the course. Welcome aboard. The course outline and learning resources are available in your student dashboard.,safe
+Annual leave approval. Your annual leave request has been approved by your manager.,safe
+Product feedback request. We would appreciate your feedback about the product you purchased. The survey takes about three minutes.,safe
+Maintenance completed. The scheduled system maintenance is complete and all services are operating normally.,safe
+Event registration. Your registration for the technology conference is confirmed. The venue details are included below.,safe
+Shared team notes. I shared the meeting notes with the project group through our normal collaboration workspace.,safe
+New payslip available. Your payslip for this month is available in the employee self-service portal.,safe
+Order confirmation. We have received your order and will send another email when it is dispatched.,safe
+University announcement. The department seminar will be held in Room 204 on Wednesday afternoon.,safe
+Document approved. The document review is complete and the latest version has been approved.,safe
+Service feedback. Thank you for contacting support. Your case has been closed after the issue was resolved.,safe
+Backup completed. The scheduled backup completed successfully. The system administrator has received the status report.,safe
+Conference reminder. A reminder that the annual conference begins next week. The agenda is available on the event website.,safe
+"New team member. Please welcome our new colleague, who joins the analytics team this Monday.",safe
+Course completion certificate. Your course completion certificate is ready to view in your learning account.,safe
+Office facilities update. The cafeteria will close early today for scheduled cleaning.,safe
+Project files uploaded. The latest project files have been uploaded to the shared team drive.,safe
